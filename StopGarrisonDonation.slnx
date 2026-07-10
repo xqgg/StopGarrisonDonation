@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+  </Configurations>
+  <Project Path="StopGarrisonDonation.csproj" Id="f1dc077b-1b7b-4bee-8aa5-5c93c755aafa">
+    <Platform Solution="*|x64" Project="x64" />
+  </Project>
+</Solution>
