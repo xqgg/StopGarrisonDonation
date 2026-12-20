@@ -13,13 +13,13 @@ namespace StopGarrisonDonation
         private bool _onlyForPlayerClan = true;
 
         public override string Id => "StopGarrisonDonation_settings";
-        public override string DisplayName => new TextObject("{=SGD_Menu_Name}禁止驻军捐赠").ToString();
+        public override string DisplayName => new TextObject("{=SGD_Menu_Name}Stop Garrison Donation Settings").ToString();
         public override string FolderName => "StopGarrisonDonation";
         public override string FormatType => "xml"; 
 
  
-        [SettingPropertyBool("{=SGD_Prop_DisableGlobally}全局禁用捐兵", Order = 0, RequireRestart = false, HintText = "{=SGD_Hint_DisableGlobally}激活此项将全局拦截所有 AI 领主的驻军捐赠行为。")]
-        [SettingPropertyGroup("{=SGD_Group_Defense}防务控制选项")]
+        [SettingPropertyBool("{=SGD_Prop_DisableGlobally}Disable Globally", Order = 0, RequireRestart = false, HintText = "{=SGD_Hint_DisableGlobally}Activating this will globally block garrison donation behavior for all AI lords.")]
+        [SettingPropertyGroup("{=SGD_Group_Defense}Defense Control Options")]
         public bool DisableGlobally
         {
             get => _disableGlobally;
@@ -33,8 +33,8 @@ namespace StopGarrisonDonation
             }
         }
 
-        [SettingPropertyBool("{=SGD_Prop_ProtectPlayerOnly}仅保护玩家封地", Order = 1, RequireRestart = false, HintText = "{=SGD_Hint_ProtectPlayerOnly}激活此项将仅拦截目标定居点所有者为玩家家族的驻军捐赠行为。")]
-        [SettingPropertyGroup("{=SGD_Group_Defense}防务控制选项")]
+        [SettingPropertyBool("{=SGD_Prop_ProtectPlayerOnly}Protect Player Fiefs Only", Order = 1, RequireRestart = false, HintText = "{=SGD_Hint_ProtectPlayerOnly}Activating this will only block donations when the settlement belongs to the player's clan.")]
+        [SettingPropertyGroup("{=SGD_Group_Defense}Defense Control Options")]
         public bool ProtectPlayerOnly
         {
             get => _protectPlayerOnly;
@@ -48,8 +48,8 @@ namespace StopGarrisonDonation
             }
         }
 
-        [SettingPropertyBool("{=SGD_Prop_OnlyForPlayerClan}仅限制玩家家族部队", Order = 2, RequireRestart = false, HintText = "{=SGD_Hint_OnlyForPlayerClan}激活此项将仅拦截隶属于玩家家族的 NPC 部队的驻军捐赠行为。")]
-        [SettingPropertyGroup("{=SGD_Group_Defense}防务控制选项")]
+        [SettingPropertyBool("{=SGD_Prop_OnlyForPlayerClan}Restrict Player Clan Only", Order = 2, RequireRestart = false, HintText = "{=SGD_Hint_OnlyForPlayerClan}Activating this will only block garrison donations from NPC parties belonging to the player's clan.")]
+        [SettingPropertyGroup("{=SGD_Group_Defense}Defense Control Options")]
         public bool OnlyForPlayerClan
         {
             get => _onlyForPlayerClan;

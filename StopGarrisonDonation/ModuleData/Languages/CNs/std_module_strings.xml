@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns:xsd="http://www.w3.org/2001/XMLSchema"
+      type="string">
+  <tags>
+    <tag language="简体中文" />
+  </tags>
+  <strings>
+    <string id="SGD_Menu_Name" text="禁止驻军捐赠" />
+    <string id="SGD_Group_Defense" text="防务控制选项" />
+    <string id="SGD_Prop_DisableGlobally" text="全局禁用捐兵" />
+    <string id="SGD_Hint_DisableGlobally" text="激活此项将全局拦截所有 AI 领主的驻军捐赠行为。" />
+    <string id="SGD_Prop_ProtectPlayerOnly" text="仅保护玩家封地" />
+    <string id="SGD_Hint_ProtectPlayerOnly" text="激活此项将仅拦截目标定居点所有者为玩家家族的驻军捐赠行为。" />
+    <string id="SGD_Prop_OnlyForPlayerClan" text="仅限制玩家家族部队" />
+    <string id="SGD_Hint_OnlyForPlayerClan" text="激活此项将仅拦截隶属于玩家家族的 NPC 部队的驻军捐赠行为。" />
+  </strings>
+</base>
